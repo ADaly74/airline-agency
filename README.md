@@ -32,13 +32,13 @@
 
 **عدد الركاب حسب بلد الحجز (Num Of Passengers By Booking Origin)**
 
-![Passengers by Booking Origin](airline%20agency%20%282%29.png)
+![Passengers by Booking Origin](<airline agency (2).png>)
 
 - أستراليا تتصدر بـ 25,589 راكب، تليها الصين بـ 6,791 راكب.
 
 **نسبة إتمام الحجز وقناة البيع**
 
-![Booking Completion & Sales Channel](airline%20agency%20%283%29.png)
+![Booking Completion & Sales Channel](<airline agency (3).png>)
 
 - **إتمام الحجز**: 84% من الركاب لم يكملوا عملية الحجز، مقابل 16% فقط أتموها بنجاح.
 - **قناة البيع**: 89% من الحجوزات تمت عبر الإنترنت، مقابل 11% فقط عبر الموبايل.
@@ -46,7 +46,7 @@
 
 **توزيع السفر حسب أيام الأسبوع وقنوات الحجز**
 
-![Weekly Travel Pattern](airline%20agency%20%284%29.png)
+![Weekly Travel Pattern](<airline agency (4).png>)
 
 - الثلاثاء يشهد أعلى طلب على السفر، بينما الاثنين هو الأقل.
 - منتصف الأسبوع (الثلاثاء-الخميس) بشكل عام أكثر ازدحامًا من بداية الأسبوع.
@@ -54,7 +54,7 @@
 
 **التوصيات الرئيسية (Key Business Recommendations)**
 
-![Key Recommendations](airline%20agency%20%285%29.png)
+![Key Recommendations](<airline agency (5).png>)
 
 - **تقليل نسبة التخلي عن الحجز**: تبسيط خطوات الحجز وتوفير طرق دفع متعددة وسريعة وآمنة.
 - **زيادة الحجز عبر الموبايل**: تحسين تصميم التطبيق وتجربة الاستخدام، وتقديم خصومات حصرية للحجز عبر الموبايل.
